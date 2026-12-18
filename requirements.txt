@@ -1,0 +1,11 @@
+torch>=2.1
+torchvision>=0.16
+pennylane>=0.35
+pennylane-lightning>=0.35
+numpy
+matplotlib
+seaborn
+scikit-learn
+tqdm
+cirq
+pennylane-cirq
